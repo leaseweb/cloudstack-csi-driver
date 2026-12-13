@@ -1,4 +1,4 @@
-FROM alpine:3.23
+FROM alpine:3.25
 
 LABEL \
     org.opencontainers.image.description="CloudStack CSI driver" \
