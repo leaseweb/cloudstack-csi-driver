@@ -13,6 +13,15 @@ Routine CI, linter and transitive dependency bumps are omitted. Kubernetes
 library bumps are listed, since they determine which Kubernetes releases the
 driver is built and tested against.
 
+## [v0.14.2] - 2026-12-23
+
+### Changed
+
+- Updated Kubernetes libraries to `v0.36.8`.
+- Bumped the remaining direct Go dependencies (`spf13/pflag`, `grpc`,
+  `golang.org/x/sys`, `golang.org/x/text`).
+- External e2e test binaries now pull Kubernetes v1.36.8 instead of v1.36.5.
+
 ## [v0.14.1] - 2026-10-27
 
 ### Changed
@@ -261,6 +270,7 @@ driver is built and tested against.
 Initial release, built against Kubernetes libraries `v0.25.10` and CSI spec
 v1.6.0.
 
+[v0.14.2]: https://github.com/leaseweb/cloudstack-csi-driver/compare/v0.14.1...v0.14.2
 [v0.14.1]: https://github.com/leaseweb/cloudstack-csi-driver/compare/v0.14.0...v0.14.1
 [v0.14.0]: https://github.com/leaseweb/cloudstack-csi-driver/compare/v0.13.0...v0.14.0
 [v0.13.0]: https://github.com/leaseweb/cloudstack-csi-driver/compare/v0.12.1...v0.13.0
