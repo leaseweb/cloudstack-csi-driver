@@ -14,6 +14,7 @@ jobs:
         uses: actions/setup-go@v7
         with:
           go-version: "1.26"
+          check-latest: true
       - name: Check out code
         uses: actions/checkout@v7
       - name: golangci-lint
@@ -30,6 +31,7 @@ jobs:
         uses: actions/setup-go@v7
         with:
           go-version: "1.26"
+          check-latest: true
 
       - name: Check out code
         uses: actions/checkout@v7
