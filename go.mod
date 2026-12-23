@@ -5,7 +5,6 @@ go 1.26.0
 require (
 	github.com/apache/cloudstack-go/v2 v2.17.1
 	github.com/container-storage-interface/spec v1.13.0
-	github.com/golang/mock v1.6.0
 	github.com/hashicorp/go-uuid v1.0.4
 	github.com/kubernetes-csi/csi-test/v5 v5.6.0
 	github.com/spf13/pflag v1.1.0
@@ -21,7 +20,7 @@ require (
 	k8s.io/component-base v0.37.1
 	k8s.io/klog/v2 v2.140.0
 	k8s.io/mount-utils v0.37.1
-	k8s.io/utils v0.0.0-20260707023825-cf1189d6abe3
+	k8s.io/utils v0.0.0-20261023123148-ca04ba58ecab
 )
 
 require (
